@@ -1,2 +1,2 @@
-Welcome to the Period-Pejai wiki!
+Welcome to the Period-Pejai wiki! <br>
 [[User Stories]]
