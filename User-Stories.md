@@ -8,11 +8,11 @@ Given that I have added the latest record of my period on the calendar in Period
 
 ## 2. Female travelers
 
-As a female traveler
+As a female traveler,
 I want to know when my menstruation will come. So that when I want to plan for  the trip. I can select the day that my menstruation will not come. <br>
 
 **Acceptance Criteria:** <br>
-Given that I have seen my last month's calendar , When I want to book a trip, Then I will book the period of time that in the last month my menstruation  did not come.
+Given that I have seen my last month's calendar , When I want to book a trip, Then I will book the period of time that in the last month my menstruation did not come.
 
 ## 3. Planning the pregnancy
 
@@ -25,7 +25,7 @@ Given that I can record my menstrual cycle in Period Pejai, When I want to have 
 
 ## 4. Woman having period pain <br>
 
-As a woman facing period cramps.
+As a woman facing period cramps,
 I want to keep track of my symptoms. 
 So that I could take this report of my symptoms to the physician.<br>
 
