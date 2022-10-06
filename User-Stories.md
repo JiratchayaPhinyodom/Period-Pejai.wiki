@@ -43,5 +43,5 @@ So that I could take this report of my symptoms to the physician.
 
 **Acceptance Criteria:** <br>
 
-Given that I added a note on Period-Pejai about my symptoms during or just before my period, 
+Given that I added a note on Period Pejai about my symptoms during or just before my period, 
 When my symptoms are worse, Then I may show my doctor all of my records.
