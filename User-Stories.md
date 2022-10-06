@@ -14,7 +14,7 @@ When I check next month's calendar, Then it will predict my next period for me t
 
 ```
 As a female traveler, I want to know when my menstruation will come. 
-So that when I want to plan for  the trip. I can select the day that my menstruation will not come.
+So that when I want to plan for the trip. I can select the day that my menstruation will not come.
 ```
 
 **Acceptance Criteria:** <br>
