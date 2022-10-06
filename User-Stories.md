@@ -32,7 +32,7 @@ So that I can prepare to have a baby before the ovulation date arrives.
 **Acceptance Criteria:**<br>
 
 Given that I can record my menstrual cycle in Period Pejai, When I want to have a baby, 
-Then I'm going to look at my ovulation date so I can prepare to have a baby.
+Then I am going to look at my ovulation date so I can prepare to have a baby.
 
 ## 4. Woman having period pain <br>
 
