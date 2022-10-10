@@ -24,7 +24,7 @@ Given that I see the prediction of menstruation on next month's calendar, When I
 ## 3. Planning the pregnancy
 
 ```
-As a woman who wants to have a baby, I want to know when the ovulation date will come. 
+As a woman who wants to get pregnant, I want to know when the ovulation date will come. 
 So that I can prepare to have a baby before the ovulation date arrives.
 ```
 
