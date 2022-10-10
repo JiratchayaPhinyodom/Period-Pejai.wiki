@@ -19,8 +19,7 @@ So that when I want to plan for the trip. I can select the day that my menstruat
 
 **Acceptance Criteria:** <br>
 
-Given that I have seen my last month's calendar, When I want to book a trip, 
-Then I will book the period of time that in the last month my menstruation did not come.
+Given that I see the prediction of menstruation on next month's calendar, When I want to book a trip, Then I will book the period of time that my menstruation might not come.
 
 ## 3. Planning the pregnancy
 
