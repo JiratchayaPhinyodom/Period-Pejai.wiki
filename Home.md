@@ -7,7 +7,6 @@ Project documentation for the Period-Pejai web application project.
 <br>
 
 ## Project's Plan
-<br>
 <li>[[Iteration 1 Plan]]
 <br>
 <li>[[Iteration 2 Plan]]
