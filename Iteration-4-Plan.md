@@ -34,3 +34,14 @@
 ## Retrospective Summary
 We learned about React, something I'd never done before. including how to use React and Firebase.
 In order to use this knowledge in our projects, we learned a lot. To make the web app easier for people to use, we developed and painted each page individually.
+
+## Milestone
+1. Install react
+2. Install firebase
+3. Create project in firebase.
+4. Create project in react.
+5. Write a web app that can connect to firebase.
+6. Write individual web app pages and use buttons to link each web app page.
+
+## Acceptance Criteria
+Logging in allows users to update their email password. On every page, users can enter their information and access the web application.
