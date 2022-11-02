@@ -13,4 +13,12 @@
 6. The "Home" page can show the calendar, and the user has access to select a day in the calendar.
 
 ## Tasks
-To be added
+1. Create a task board on Notion for this iteration, and enter tasks.
+2. Create a project using react.
+3. Create a project in Firebase.
+4. Add the Firebase Authentication JS SDK and initialize Firebase Authentication
+5. Create a form that allows new users to register with your app using their email address and a password. When a user completes the form, validate the email address and password provided by the user.
+6. Create a form that allows existing users to sign in using their email address and password. When a user completes the form.
+7. For each of your app's pages that need information about the signed-in user, attach an observer to the global authentication object. This observer gets called whenever the user's sign-in state changes.
+8. Create a decorative sketch on each page.
+9. Connect firebase to login system in react to allow users to login.
