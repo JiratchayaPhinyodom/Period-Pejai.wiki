@@ -3,7 +3,6 @@ Project documentation for the Period-Pejai web application project.
 ## Project's Documentation
 <li>[[Vision Statement]]
 <br>
-<br>
 <li>[[User Stories]]
 <br>
 
