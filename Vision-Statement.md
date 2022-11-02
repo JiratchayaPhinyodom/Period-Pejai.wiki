@@ -8,11 +8,8 @@ Applications that are related or similar include the Period Tracker App, the Hea
 
 ## Vision
 
-For the women
-who want to check their per,
-our product is an easy to use web application that 
-allows people to create or participate in polls and surveys,
-and view or modify one's choice any time during the polling period.
+For ladies who are menstruating and wish to track their menstrual cycles An app called Period-Pejai was developed to make it easier for women to send reminders and verify the date of their next period in advance. We'll work to lessen the likelihood that menstrual blood or stains may end up on your underwear and cause ladies to feel uncomfortable in public. Women can also use the ovulation date as a tool to plan for or prevent conception. Users can also record symptoms to refer to the doctor in case they have a woman's health problem. We plan to create this app as thoroughly as we can since, as an all-female development team, we have seen and comprehended the issues women confront.
+
 
 1. Tracking your cycle and note your symptoms:
 
