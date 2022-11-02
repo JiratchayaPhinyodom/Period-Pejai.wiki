@@ -22,3 +22,15 @@
 7. For each of your app's pages that need information about the signed-in user, attach an observer to the global authentication object. This observer gets called whenever the user's sign-in state changes.
 8. Create a decorative sketch on each page.
 9. Connect firebase to login system in react to allow users to login.
+
+## Evaluation Criteria
+1. Users can register or can log in via the web app.
+2. Users can change their password when they forget their password, including changing the password after the users has logged in.
+3. The users has the option to log out of the system after use.
+4. There are buttons in web apps that connect to every page.
+5. The users can fill in information about the menstrual cycle on the "Settings" page.
+6. In the calendar, the users can choose the start and end of the menstrual cycle.
+
+## Retrospective Summary
+We learned about React, something I'd never done before. including how to use React and Firebase.
+In order to use this knowledge in our projects, we learned a lot. To make the web app easier for people to use, we developed and painted each page individually.
