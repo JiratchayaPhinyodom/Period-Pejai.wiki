@@ -14,11 +14,10 @@ For ladies who are menstruating and wish to track their menstrual cycles An app 
 1. Tracking your cycle and note your symptoms:
 
 ![Tracking-period](https://github.com/JiratchayaPhinyodom/Period-Pejai/blob/master/period-record.png)
+![Predict-period](https://github.com/JiratchayaPhinyodom/Period-Pejai/blob/master/period-next.png)
 
 
 2. Authenticated user can receive notifications through LINE Notify before their period come to prepare themselves:
-
-![Predict-period](https://github.com/JiratchayaPhinyodom/Period-Pejai/blob/master/period-next.png)
 
 ## Main Features
 
