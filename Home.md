@@ -1,5 +1,7 @@
 Welcome to the Period-Pejai wiki! <br>
 Project documentation for the Period-Pejai web application project.
+## Project's Documentation
+[[Vision Statement]]
 <br>
 <br>
 <li>[[User Stories]]
