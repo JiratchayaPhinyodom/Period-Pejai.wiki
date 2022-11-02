@@ -6,6 +6,7 @@ Project documentation for the Period-Pejai web application project.
 <br>
 <li>[[User Stories]]
 <br>
+## Project's Plan
 <li>[[Iteration 1 Plan]]
 <br>
 <li>[[Iteration 2 Plan]]
