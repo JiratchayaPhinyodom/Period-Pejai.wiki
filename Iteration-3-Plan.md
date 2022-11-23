@@ -14,4 +14,6 @@ The objectives of this iteration are to construct the Home page. Databases can s
 
 
 ## Retrospective Summary
-Know how to utilize and access databases, for example, the information that a user input should be kept in the database so that we may examine that data.
+- What went well?
+- What went wrong?
+- What could be improved?
