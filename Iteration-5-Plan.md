@@ -5,6 +5,7 @@
 - Make homepage and setting page work smoothly.
 - The calculation of next period work as planned.
 - Give every page as much decoration as possible. 
+- Deploy our website.
 
 ## Features
 1. New users can login with Google account.
