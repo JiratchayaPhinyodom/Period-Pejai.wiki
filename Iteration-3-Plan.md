@@ -19,5 +19,5 @@ User's data can keep to database.
 - What went wrong? <br>
 In setting page user can write negative or string, it's should be positive integer.
 - What could be improved? <br>
-tab
+tba
 
