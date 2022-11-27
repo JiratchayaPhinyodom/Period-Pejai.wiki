@@ -44,13 +44,12 @@
 8. The webpage is deployed and run correctly.
 
 ## Retrospective Summary
-1. The "Aquaholic" team helped us on LINE notify function and we would like to say thank you for their help and we appreciated their help so much.
-2. We are proud of the success of connecting backend and front-end correctly and all requests works well.
-3. Our concern on this iteration is about LINE notify because we do not know that we will finish it on time or not.
-4. What we did well as a team are working on time. We are able to make our features and connecting on time.
-5. What we did not well as a team are the communication on code. It's difficult to understand some of them because there's not so many comment on it.
-6. The changes we should consider making as a team going forward are communication in code. We should improve our comments and make daily scrums more cleary.
-7. We would like to discuss more about LINE Notify and CORS more on the next iteration.
+- What went well? <br>
+Front-end and backend can send requests and responses.
+- What went wrong? <br>
+Found some error on fetching data after deploy.
+- What could be improved? <br>
+Fix all fetching errors.
 
 ## Milestone
 1. Write a web app that can connect to firebase.
