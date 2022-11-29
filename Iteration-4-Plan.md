@@ -49,4 +49,5 @@ Add features that should be included in the calendar.
 6. Write individual web app pages and use buttons to link each web app page.
 
 ## Acceptance Criteria
-Logging in allows users to update their email password. On every page, users can enter their information and access the web application.
+Logging in allows users to update their email password. On every page, users can enter their information and access the web application.<br>
+Some features in the calendar are now available.
