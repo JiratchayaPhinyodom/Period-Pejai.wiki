@@ -10,6 +10,7 @@
 2. Add reroad the web page after users press save information.
 3. Fixed the problem of the program not supporting new users.
 4. Fixed issues with features that could not save user data in the database.
+5. Fix all fetching errors.
 
 ## Evaluation Criteria
 1. New and existing users can use the web app without any problems.
@@ -30,3 +31,18 @@ After the welding of the front-end and back-end. Most of the people on the front
 
 ## Acceptance Criteria
 Users can use our application without any problems.
+
+## Retrospective Summary
+- What went well? <br>
+We will solve all the problems.
+- What went wrong? <br>
+Found some error on fetching data after deploy.
+- What could be improved? <br>
+Fix all fetching errors.
+
+## Milestone
+1. Fixed all bugs caused by bug hunting.
+2. Fixed new found bugs.
+
+## Acceptance Criteria
+The application can be used without any problems.
