@@ -32,8 +32,13 @@
 6. In the calendar, the users can choose the start and end of the menstrual cycle.
 
 ## Retrospective Summary
-We learned about React, something I'd never done before. including how to use React and Firebase.
-In order to use this knowledge in our projects, we learned a lot. To make the web app easier for people to use, we developed and painted each page individually.
+- What went well? <br>
+Able to sing up and login with email and password. Including update password and forgot password.
+Can choose the time period then up can be highlighted in the calendar
+- What went wrong? <br>
+Multiple periods cannot be selected in the calendar.
+- What could be improved? <br>
+Add features that should be included in the calendar.
 
 ## Milestone
 1. Install react
