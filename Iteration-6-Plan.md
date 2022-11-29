@@ -22,9 +22,9 @@
 - What went well? <br>
 We will solve all the problems.
 - What went wrong? <br>
-Found some error on fetching data after deploy.
+Found an error that I haven't seen.
 - What could be improved? <br>
-Fix all fetching errors.
+Fix all errors.
 
 ## Milestone
 1. Fixed all bugs caused by bug hunting.
